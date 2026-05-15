@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar glass">
+
+    <h2>Smart Notes</h2>
+
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="notes.html">Notes</a></li>
+      <li><a href="admin.html">Admin</a></li>
+      <li onclick="logout()">Logout</li>
+    </ul>
+
+  </aside>
+
+  <main class="main-content">
+
+    <header class="glass header">
+
+      <h1>Dashboard</h1>
+
+      <input type="text" placeholder="Search Notes...">
+
+    </header>
+
+    <section class="hero glass">
+
+      <h2>Welcome To Smart Notes Network</h2>
+
+      <p>Professional Student Notes Portal</p>
+
+    </section>
+
+    <section class="stats-grid">
+
+      <div class="stat-card glass">
+        <h3>Departments</h3>
+        <p>4</p>
+      </div>
+
+      <div class="stat-card glass">
+        <h3>Subjects</h3>
+        <p>12</p>
+      </div>
+
+      <div class="stat-card glass">
+        <h3>PDF Notes</h3>
+        <p>20+</p>
+      </div>
+
+    </section>
+
+    <section class="department-grid">
+
+      <div class="department-card glass" onclick="openDepartment('CSE')">
+        <h3>CSE</h3>
+      </div>
+
+      <div class="department-card glass" onclick="openDepartment('ECE')">
+        <h3>ECE</h3>
+      </div>
+
+      <div class="department-card glass" onclick="openDepartment('EEE')">
+        <h3>EEE</h3>
+      </div>
+
+      <div class="department-card glass" onclick="openDepartment('MECH')">
+        <h3>MECH</h3>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

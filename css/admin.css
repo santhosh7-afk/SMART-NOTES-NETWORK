@@ -1,0 +1,44 @@
+.admin-container{
+padding:40px;
+border-radius:20px;
+max-width:700px;
+margin:auto;
+margin-top:40px;
+}
+
+.admin-container h1{
+margin-bottom:10px;
+}
+
+.admin-container p{
+margin-bottom:30px;
+color:#cbd5e1;
+}
+
+.admin-container input{
+width:100%;
+padding:14px;
+margin:15px 0;
+border:none;
+border-radius:10px;
+background:#1e293b;
+color:white;
+font-size:16px;
+}
+
+.admin-container input::placeholder{
+color:#94a3b8;
+}
+
+#uploadedNotes{
+margin-top:30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.upload-card{
+padding:20px;
+border-radius:15px;
+background:#1e293b;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Notes</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside class="sidebar glass">
+
+<h2>Smart Notes</h2>
+
+<ul>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="subjects.html">Subjects</a></li>
+<li><a href="notes.html">Notes</a></li>
+<li><a href="admin.html">Admin</a></li>
+<li onclick="logout()">Logout</li>
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<header class="glass header">
+
+<h1>Notes</h1>
+
+<input type="text" id="searchInput" placeholder="Search Subjects">
+
+</header>
+
+<section class="notes-grid" id="notesGrid"></section>
+
+</main>
+
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/notes.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Panel</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="admin-container glass">
+
+<h1>Admin Panel</h1>
+
+<select id="branch">
+
+<option value="">Select Branch</option>
+
+<option value="CSE">CSE</option>
+<option value="ECE">ECE</option>
+<option value="EEE">EEE</option>
+<option value="MECH">MECH</option>
+
+</select>
+
+<select id="semester">
+
+<option value="">Select Semester</option>
+
+<option value="1-1">1-1</option>
+<option value="1-2">1-2</option>
+
+<option value="2-1">2-1</option>
+<option value="2-2">2-2</option>
+
+<option value="3-1">3-1</option>
+<option value="3-2">3-2</option>
+
+<option value="4-1">4-1</option>
+<option value="4-2">4-2</option>
+
+</select>
+
+<input type="text" id="subjectName" placeholder="Subject Name">
+
+<input type="text" id="pdfLink" placeholder="Paste PDF Link">
+
+<button onclick="addSubject()">Add Subject</button>
+
+<hr>
+
+<div id="subjectContainer"></div>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

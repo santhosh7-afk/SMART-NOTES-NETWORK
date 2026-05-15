@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Subjects</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+<h1>Subjects</h1>
+
+<div class="filters glass">
+
+<select id="branchFilter">
+
+<option value="">Select Branch</option>
+
+<option value="CSE">CSE</option>
+<option value="ECE">ECE</option>
+<option value="EEE">EEE</option>
+<option value="MECH">MECH</option>
+
+</select>
+
+<select id="semesterFilter">
+
+<option value="">Select Semester</option>
+
+<option value="1-1">1-1</option>
+<option value="1-2">1-2</option>
+
+<option value="2-1">2-1</option>
+<option value="2-2">2-2</option>
+
+<option value="3-1">3-1</option>
+<option value="3-2">3-2</option>
+
+<option value="4-1">4-1</option>
+<option value="4-2">4-2</option>
+
+</select>
+
+<button onclick="filterSubjects()">
+
+Search
+
+</button>
+
+</div>
+
+<div id="subjects-grid"></div>
+
+</div>
+
+<script src="js/subjects.js"></script>
+
+</body>
+</html>S
